@@ -1,0 +1,98 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: rgba(128, 0, 128, 0.504);
+    display: flex;
+    justify-content: center;
+    /* centra horizontal */
+    align-items: center;
+    /* centra vertical */
+    height: 100vh;
+    /* ocupa toda la pantalla */
+}
+
+#listainscripcion,
+#login,
+#solicitudes,
+#incorporacion,
+#admitidos {
+    background-color: cornflowerblue;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 50px 50px 50px;
+    width: auto;
+    height: auto;
+    border: 2px solid white;
+    border-radius: 40px;
+}
+
+#registro {
+    background-color: cornflowerblue;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 50px;
+    width: 500px;
+    height: auto;
+    border: 2px solid white;
+    border-radius: 40px;
+    text-align: center;
+}
+
+#registro form {
+    margin-top: 50px;
+}
+
+h2 {
+    margin-top: 50px;
+}
+
+#listainscripcion table,#solicitudes table {
+    margin-top: 50px;
+    text-align: center;
+}
+
+td,
+th {
+    padding: 15px;
+}
+
+a {
+    text-decoration: none;
+    color: bisque
+}
+
+th {
+    background-color: rgb(178, 201, 244);
+    color: rgb(0, 0, 0);
+}
+
+td {
+    background-color: rgb(48, 113, 234);
+}
+
+#botones {
+    display: flex;
+    flex-direction: row;
+    margin-top: 50px;
+    margin-right: 50px;
+}
+
+#botones button,#enviarsolicitud {
+    margin-left: 50px;
+    padding: 10px;
+}
+
+#enviar {
+    padding: 10px;
+}
+
+button a {
+    color: black;
+}
